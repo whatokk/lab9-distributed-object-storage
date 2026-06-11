@@ -63,7 +63,7 @@ jobs:
       - name: Step 11 simulate one disk failure
         run: |
           docker compose down | tee process_records_results/step11-compose-down.txt
-          rm -rf data3
+          sudo rm -rf data3
           mkdir data3
           echo "data3 deleted and recreated to simulate disk failure" | tee process_records_results/step11-disk-failure.txt
           ls -la data3 | tee -a process_records_results/step11-disk-failure.txt
