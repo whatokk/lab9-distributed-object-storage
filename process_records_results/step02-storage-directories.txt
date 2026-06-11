@@ -1,0 +1,12 @@
+total 44
+drwxr-xr-x 9 runner runner 4096 Jun 11 17:19 .
+drwxr-xr-x 3 runner runner 4096 Jun 11 17:19 ..
+drwxr-xr-x 7 runner runner 4096 Jun 11 17:19 .git
+drwxr-xr-x 3 runner runner 4096 Jun 11 17:19 .github
+-rw-r--r-- 1 runner runner  365 Jun 11 17:19 README.md
+drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data1
+drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data2
+drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data3
+drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data4
+-rw-r--r-- 1 runner runner  542 Jun 11 17:19 docker-compose.yml
+drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 process_records_results

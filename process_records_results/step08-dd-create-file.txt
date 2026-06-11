@@ -1,0 +1,3 @@
+20+0 records in
+20+0 records out
+20971520 bytes (21 MB, 20 MiB) copied, 0.0649245 s, 323 MB/s

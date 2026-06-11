@@ -1,0 +1,571 @@
+minio-fault-tolerance	Set up job	﻿2026-06-11T17:19:07.3303106Z Current runner version: '2.334.0'
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3339650Z ##[group]Runner Image Provisioner
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3340923Z Hosted Compute Agent
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3341941Z Version: 20260527.539
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3342958Z Commit: a891dd388383b896fa6ac04a82c0b75cec981078
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3344125Z Build Date: 2026-05-27T21:39:57Z
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3345500Z Worker ID: {359e5426-3ca5-4b51-852c-6c758e2d5bda}
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3346653Z Azure Region: eastus
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3347643Z ##[endgroup]
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3349958Z ##[group]Operating System
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3350971Z Ubuntu
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3351932Z 24.04.4
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3352779Z LTS
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3353559Z ##[endgroup]
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3354569Z ##[group]Runner Image
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3355508Z Image: ubuntu-24.04
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3356438Z Version: 20260607.184.1
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3358520Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260607.184/images/ubuntu/Ubuntu2404-Readme.md
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3361812Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260607.184
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3363428Z ##[endgroup]
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3365355Z ##[group]GITHUB_TOKEN Permissions
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3368458Z Contents: read
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3369473Z Metadata: read
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3370315Z Packages: read
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3371143Z ##[endgroup]
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3373895Z Secret source: Actions
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3375408Z Prepare workflow directory
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3821598Z Prepare all required actions
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.3873407Z Getting action download info
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.8379077Z Download action repository 'actions/checkout@v4' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+minio-fault-tolerance	Set up job	2026-06-11T17:19:07.9294054Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+minio-fault-tolerance	Set up job	2026-06-11T17:19:08.1375837Z Complete job name: minio-fault-tolerance
+minio-fault-tolerance	Checkout source code	﻿2026-06-11T17:19:08.2147628Z ##[group]Run actions/checkout@v4
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2148816Z with:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2149385Z   repository: whatokk/lab9-distributed-object-storage
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2154633Z   token: ***
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2155125Z   ssh-strict: true
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2155612Z   ssh-user: git
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2156098Z   persist-credentials: true
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2156640Z   clean: true
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2157134Z   sparse-checkout-cone-mode: true
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2157713Z   fetch-depth: 1
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2158421Z   fetch-tags: false
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2158926Z   show-progress: true
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2159427Z   lfs: false
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2159879Z   submodules: false
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2160360Z   set-safe-directory: true
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.2161139Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3303127Z Syncing repository: whatokk/lab9-distributed-object-storage
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3306383Z ##[group]Getting Git version info
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3308444Z Working directory is '/home/runner/work/lab9-distributed-object-storage/lab9-distributed-object-storage'
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3310103Z [command]/usr/bin/git version
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3346156Z git version 2.54.0
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3371554Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3387199Z Temporarily overriding HOME='/home/runner/work/_temp/4296340d-be09-4a2e-9e50-b368d7949d73' before making global git config changes
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3390151Z Adding repository directory to the temporary git global config as a safe directory
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3402427Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lab9-distributed-object-storage/lab9-distributed-object-storage
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3444238Z Deleting the contents of '/home/runner/work/lab9-distributed-object-storage/lab9-distributed-object-storage'
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3447201Z ##[group]Initializing the repository
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3453493Z [command]/usr/bin/git init /home/runner/work/lab9-distributed-object-storage/lab9-distributed-object-storage
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3523522Z hint: Using 'master' as the name for the initial branch. This default branch name
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3525987Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3527934Z hint: to use in all of your new repositories, which will suppress this warning,
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3529454Z hint: call:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3530010Z hint:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3530674Z hint: 	git config --global init.defaultBranch <name>
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3531466Z hint:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3532201Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3533321Z hint: 'development'. The just-created branch can be renamed via this command:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3534273Z hint:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3534948Z hint: 	git branch -m <name>
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3535589Z hint:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3536370Z hint: Disable this message with "git config set advice.defaultBranchName false"
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3537948Z Initialized empty Git repository in /home/runner/work/lab9-distributed-object-storage/lab9-distributed-object-storage/.git/
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3542276Z [command]/usr/bin/git remote add origin https://github.com/whatokk/lab9-distributed-object-storage
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3583537Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3590227Z ##[group]Disabling automatic garbage collection
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3591020Z [command]/usr/bin/git config --local gc.auto 0
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3622652Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3623478Z ##[group]Setting up auth
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3632457Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.3669333Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4002068Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4035339Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4270055Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4305414Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4550406Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4585626Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4587098Z ##[group]Fetching the repository
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.4595554Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +bfcc7c68af3dd282775c61dc2546298bf1998e2e:refs/remotes/origin/main
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6320885Z From https://github.com/whatokk/lab9-distributed-object-storage
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6322124Z  * [new ref]         bfcc7c68af3dd282775c61dc2546298bf1998e2e -> origin/main
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6352773Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6354182Z ##[group]Determining the checkout info
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6355790Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6361110Z [command]/usr/bin/git sparse-checkout disable
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6403802Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6429882Z ##[group]Checking out the ref
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6433547Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6475775Z Switched to a new branch 'main'
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6478778Z branch 'main' set up to track 'origin/main'.
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6485060Z ##[endgroup]
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6520864Z [command]/usr/bin/git log -1 --format=%H
+minio-fault-tolerance	Checkout source code	2026-06-11T17:19:08.6543477Z bfcc7c68af3dd282775c61dc2546298bf1998e2e
+minio-fault-tolerance	Step 1 and 2 create storage directories	﻿2026-06-11T17:19:08.6742747Z ##[group]Run mkdir -p process_records_results
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.6743600Z ^[[36;1mmkdir -p process_records_results^[[0m
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.6744304Z ^[[36;1mmkdir -p data1 data2 data3 data4^[[0m
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.6745394Z ^[[36;1mls -la | tee process_records_results/step02-storage-directories.txt^[[0m
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.6881705Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.6882353Z ##[endgroup]
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7002246Z total 44
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7003019Z drwxr-xr-x 9 runner runner 4096 Jun 11 17:19 .
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7003786Z drwxr-xr-x 3 runner runner 4096 Jun 11 17:19 ..
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7004501Z drwxr-xr-x 7 runner runner 4096 Jun 11 17:19 .git
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7005213Z drwxr-xr-x 3 runner runner 4096 Jun 11 17:19 .github
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7005923Z -rw-r--r-- 1 runner runner  365 Jun 11 17:19 README.md
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7006646Z drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data1
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7007340Z drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data2
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7008265Z drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data3
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7009040Z drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 data4
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7009793Z -rw-r--r-- 1 runner runner  542 Jun 11 17:19 docker-compose.yml
+minio-fault-tolerance	Step 1 and 2 create storage directories	2026-06-11T17:19:08.7010667Z drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 process_records_results
+minio-fault-tolerance	Step 3 and 4 show docker compose file	﻿2026-06-11T17:19:08.7056335Z ##[group]Run cat docker-compose.yml | tee process_records_results/step03-docker-compose.yml
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7057614Z ^[[36;1mcat docker-compose.yml | tee process_records_results/step03-docker-compose.yml^[[0m
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7059411Z ^[[36;1mdocker compose version | tee process_records_results/docker-compose-version.txt^[[0m
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7090623Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7091186Z ##[endgroup]
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7229528Z services:
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7230296Z   minio:
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7230772Z     image: quay.io/minio/minio
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7231367Z     container_name: cloud-minio
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7231923Z     volumes:
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7232474Z       - ./data1:/data1
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7233271Z       - ./data2:/data2
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7234075Z       - ./data3:/data3
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7234873Z       - ./data4:/data4
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7235410Z     ports:
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7235845Z       - "9000:9000"
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7236312Z       - "9001:9001"
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7236830Z     environment:
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7237307Z       MINIO_ROOT_USER: admin
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7237878Z       MINIO_ROOT_PASSWORD: password123
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7238924Z     command: server /data{1...4} --console-address ":9001"
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7239420Z 
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7239612Z   mc:
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7240037Z     image: minio/mc
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7240522Z     container_name: cloud-mc
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7241044Z     depends_on:
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7241505Z       - minio
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7241975Z     entrypoint: /bin/sh
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7242511Z     command: -c "tail -f /dev/null"
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:08.7243073Z     tty: true
+minio-fault-tolerance	Step 3 and 4 show docker compose file	2026-06-11T17:19:12.4919047Z Docker Compose version v2.38.2
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	﻿2026-06-11T17:19:12.5030403Z ##[group]Run docker compose up -d
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:12.5030810Z ^[[36;1mdocker compose up -d^[[0m
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:12.5031136Z ^[[36;1msleep 20^[[0m
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:12.5031512Z ^[[36;1mdocker ps | tee process_records_results/step05-docker-ps.txt^[[0m
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:12.5032109Z ^[[36;1mdocker logs cloud-minio --tail 80 | tee process_records_results/step05-minio-logs.txt^[[0m
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:12.5067525Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:12.5067855Z ##[endgroup]
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.0389969Z  minio Pulling 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.0391065Z  mc Pulling 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4080486Z  b83ce1c86227 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4082189Z  b83ce1c86227 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4082990Z  f94d28849fa3 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4089077Z  81260b173076 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4089560Z  4a93952ab9ce Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4089985Z  f9c0805c25ee Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4090390Z  b268f447c871 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4090667Z  1008deaf6ec4 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4091014Z  f29310fc4a8a Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4091880Z  9404e0df6bd3 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4092297Z  b7c1efd1d2b4 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4092749Z  f29310fc4a8a Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4093107Z  9404e0df6bd3 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4093457Z  b7c1efd1d2b4 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4093829Z  71e9fc939447 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4094240Z  c1bc68842c41 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4094658Z  0288b5a0d7e7 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4095052Z  34013573f278 Pulling fs layer 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4095433Z  1008deaf6ec4 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4095827Z  71e9fc939447 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4096426Z  c1bc68842c41 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4096764Z  f9c0805c25ee Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4097120Z  0288b5a0d7e7 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4097475Z  34013573f278 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4097816Z  81260b173076 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4098332Z  f94d28849fa3 Waiting 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4120060Z  b268f447c871 Downloading [==>                                                ]  3.479kB/70.45kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4144745Z  b268f447c871 Downloading [==================================================>]  70.45kB/70.45kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4147110Z  b268f447c871 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4157581Z  4a93952ab9ce Downloading [=>                                                 ]  3.478kB/129.9kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4194308Z  b83ce1c86227 Downloading [>                                                  ]  81.28kB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4195197Z  b83ce1c86227 Downloading [>                                                  ]  81.28kB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4196598Z  4a93952ab9ce Downloading [==================================================>]  129.9kB/129.9kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4197437Z  4a93952ab9ce Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4198139Z  4a93952ab9ce Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4437011Z  f29310fc4a8a Downloading [==============>                                    ]  3.479kB/11.87kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4438871Z  f29310fc4a8a Downloading [==================================================>]  11.87kB/11.87kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4439990Z  f29310fc4a8a Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4458688Z  9404e0df6bd3 Downloading [>                                                  ]    114kB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4522335Z  b83ce1c86227 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4523276Z  b83ce1c86227 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4524052Z  b83ce1c86227 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4575515Z  b83ce1c86227 Extracting [>                                                  ]   98.3kB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4576792Z  b83ce1c86227 Extracting [>                                                  ]   98.3kB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4778469Z  b7c1efd1d2b4 Downloading [>                                                  ]    114kB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4984498Z  9404e0df6bd3 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.4986215Z  9404e0df6bd3 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5076010Z  f94d28849fa3 Downloading [>                                                  ]  32.06kB/1.637MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5247067Z  f94d28849fa3 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5268707Z  f94d28849fa3 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5348971Z  b7c1efd1d2b4 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5415479Z  81260b173076 Downloading [=>                                                 ]   3.43kB/122.7kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5440058Z  81260b173076 Downloading [==================================================>]  122.7kB/122.7kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5441373Z  81260b173076 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5442291Z  81260b173076 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5689484Z  f9c0805c25ee Downloading [>                                                  ]  409.6kB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5724630Z  b83ce1c86227 Extracting [==============>                                    ]  2.064MB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.5725787Z  b83ce1c86227 Extracting [==============>                                    ]  2.064MB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6064754Z  71e9fc939447 Downloading [>                                                  ]  32.77kB/2.402MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6324935Z  71e9fc939447 Downloading [==================================================>]  2.402MB/2.402MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6326464Z  71e9fc939447 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6328366Z  71e9fc939447 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6738839Z  c1bc68842c41 Downloading [====>                                              ]  16.38kB/180.3kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6779125Z  c1bc68842c41 Downloading [==================================================>]  180.3kB/180.3kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6780072Z  c1bc68842c41 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6780501Z  c1bc68842c41 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.6988410Z  f9c0805c25ee Downloading [==========================>                        ]  21.22MB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7118548Z  b83ce1c86227 Extracting [============================================>      ]  6.488MB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7119935Z  b83ce1c86227 Extracting [============================================>      ]  6.488MB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7158275Z  1008deaf6ec4 Downloading [>                                                  ]  115.9kB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7431954Z  b83ce1c86227 Extracting [==================================================>]  7.241MB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7434045Z  b83ce1c86227 Extracting [==================================================>]  7.241MB/7.241MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7536897Z  b83ce1c86227 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7537429Z  b83ce1c86227 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7674694Z  f94d28849fa3 Extracting [=>                                                 ]  32.77kB/1.637MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7678172Z  4a93952ab9ce Extracting [==================================================>]  129.9kB/129.9kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7955896Z  0288b5a0d7e7 Downloading [==================================================>]  11.88kB/11.88kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7964108Z  0288b5a0d7e7 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7972908Z  0288b5a0d7e7 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.7991898Z  f9c0805c25ee Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.8010886Z  f9c0805c25ee Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.8318620Z  34013573f278 Downloading [==================================================>]     496B/496B
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9300121Z  34013573f278 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9300956Z  34013573f278 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9302001Z  1008deaf6ec4 Downloading [=====================================>             ]  8.469MB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9331156Z  f94d28849fa3 Extracting [=============================>                     ]  950.3kB/1.637MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9384834Z  1008deaf6ec4 Verifying Checksum 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9385852Z  1008deaf6ec4 Download complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9530711Z  f94d28849fa3 Extracting [==================================================>]  1.637MB/1.637MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:13.9554633Z  f94d28849fa3 Extracting [==================================================>]  1.637MB/1.637MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3794893Z  4a93952ab9ce Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3795927Z  f94d28849fa3 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3807426Z  b268f447c871 Extracting [=======================>                           ]  32.77kB/70.45kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3813362Z  b268f447c871 Extracting [==================================================>]  70.45kB/70.45kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3820228Z  b268f447c871 Extracting [==================================================>]  70.45kB/70.45kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3828694Z  81260b173076 Extracting [=============>                                     ]  32.77kB/122.7kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3843172Z  81260b173076 Extracting [==================================================>]  122.7kB/122.7kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.3844088Z  81260b173076 Extracting [==================================================>]  122.7kB/122.7kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.4314388Z  81260b173076 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.4314799Z  b268f447c871 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.4392866Z  f29310fc4a8a Extracting [==================================================>]  11.87kB/11.87kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.4396774Z  f29310fc4a8a Extracting [==================================================>]  11.87kB/11.87kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.4476653Z  f9c0805c25ee Extracting [>                                                  ]    426kB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.4485862Z  f29310fc4a8a Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.4515138Z  9404e0df6bd3 Extracting [>                                                  ]  131.1kB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.5498889Z  f9c0805c25ee Extracting [========>                                          ]   6.39MB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.5523260Z  9404e0df6bd3 Extracting [=========================>                         ]  5.767MB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.6442472Z  9404e0df6bd3 Extracting [==================================================>]  11.19MB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.6535029Z  f9c0805c25ee Extracting [===============>                                   ]  11.93MB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.6722603Z  9404e0df6bd3 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.6747744Z  b7c1efd1d2b4 Extracting [>                                                  ]  131.1kB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.7572221Z  f9c0805c25ee Extracting [======================>                            ]  17.89MB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.7772785Z  b7c1efd1d2b4 Extracting [==========================>                        ]  6.029MB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.8573973Z  f9c0805c25ee Extracting [==================================>                ]  27.26MB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.8655902Z  b7c1efd1d2b4 Extracting [==================================================>]  11.19MB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.8872095Z  b7c1efd1d2b4 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.8953358Z  mc Pulled 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:14.9596889Z  f9c0805c25ee Extracting [==========================================>        ]  33.23MB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.0322748Z  f9c0805c25ee Extracting [==================================================>]  39.45MB/39.45MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.0522872Z  f9c0805c25ee Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.0545854Z  1008deaf6ec4 Extracting [>                                                  ]  131.1kB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.1548560Z  1008deaf6ec4 Extracting [=================================>                 ]  7.471MB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2063054Z  1008deaf6ec4 Extracting [==================================================>]  11.19MB/11.19MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2229656Z  1008deaf6ec4 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2239921Z  71e9fc939447 Extracting [>                                                  ]  32.77kB/2.402MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2532039Z  71e9fc939447 Extracting [==================================================>]  2.402MB/2.402MB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2715320Z  71e9fc939447 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2747717Z  c1bc68842c41 Extracting [=========>                                         ]  32.77kB/180.3kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2854047Z  c1bc68842c41 Extracting [==================================================>]  180.3kB/180.3kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2870705Z  c1bc68842c41 Extracting [==================================================>]  180.3kB/180.3kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2954411Z  c1bc68842c41 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2978899Z  0288b5a0d7e7 Extracting [==================================================>]  11.88kB/11.88kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.2979802Z  0288b5a0d7e7 Extracting [==================================================>]  11.88kB/11.88kB
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3042820Z  0288b5a0d7e7 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3055427Z  34013573f278 Extracting [==================================================>]     496B/496B
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3060059Z  34013573f278 Extracting [==================================================>]     496B/496B
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3126898Z  34013573f278 Pull complete 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3179638Z  minio Pulled 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3259086Z  Network lab9-distributed-object-storage_default  Creating
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3658311Z  Network lab9-distributed-object-storage_default  Created
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3665597Z  Container cloud-minio  Creating
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3863947Z  Container cloud-minio  Created
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3864603Z  Container cloud-mc  Creating
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3967344Z  Container cloud-mc  Created
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:15.3977527Z  Container cloud-minio  Starting
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:16.1351057Z  Container cloud-minio  Started
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:16.1351602Z  Container cloud-mc  Starting
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:16.2651386Z  Container cloud-mc  Started
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3086838Z CONTAINER ID   IMAGE                 COMMAND                  CREATED          STATUS          PORTS                                                             NAMES
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3089392Z 98a23f3a5762   minio/mc              "/bin/sh -c 'tail -f…"   21 seconds ago   Up 20 seconds                                                                     cloud-mc
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3097824Z 35f04037bf62   quay.io/minio/minio   "/usr/bin/docker-ent…"   21 seconds ago   Up 20 seconds   0.0.0.0:9000-9001->9000-9001/tcp, [::]:9000-9001->9000-9001/tcp   cloud-minio
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3310123Z INFO: Formatting 1st pool, 1 set(s), 4 drives per set.
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3311100Z INFO: WARNING: Host local has more than 2 drives of set. A host failure will result in data becoming unavailable.
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3311955Z MinIO Object Storage Server
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3314334Z Copyright: 2015-2026 MinIO, Inc.
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3315085Z License: GNU AGPLv3 - https://www.gnu.org/licenses/agpl-3.0.html
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3315767Z Version: RELEASE.2025-09-07T16-13-09Z (go1.24.6 linux/amd64)
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3316212Z 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3316581Z API: http://172.18.0.2:9000  http://127.0.0.1:9000 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3317191Z WebUI: http://172.18.0.2:9001 http://127.0.0.1:9001  
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3317612Z 
+minio-fault-tolerance	Step 5 launch distributed MinIO cluster	2026-06-11T17:19:36.3317925Z Docs: https://docs.min.io
+minio-fault-tolerance	Step 6 configure MinIO client alias	﻿2026-06-11T17:19:36.3357655Z ##[group]Run docker exec cloud-mc mc alias set myminio http://minio:9000 admin password123 | tee process_records_results/step06-mc-alias.txt
+minio-fault-tolerance	Step 6 configure MinIO client alias	2026-06-11T17:19:36.3358908Z ^[[36;1mdocker exec cloud-mc mc alias set myminio http://minio:9000 admin password123 | tee process_records_results/step06-mc-alias.txt^[[0m
+minio-fault-tolerance	Step 6 configure MinIO client alias	2026-06-11T17:19:36.3391877Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 6 configure MinIO client alias	2026-06-11T17:19:36.3392166Z ##[endgroup]
+minio-fault-tolerance	Step 6 configure MinIO client alias	2026-06-11T17:19:36.4086711Z Added `myminio` successfully.
+minio-fault-tolerance	Step 7 create bucket	﻿2026-06-11T17:19:36.4160319Z ##[group]Run docker exec cloud-mc mc mb myminio/my-cloud-storage | tee process_records_results/step07-create-bucket.txt
+minio-fault-tolerance	Step 7 create bucket	2026-06-11T17:19:36.4161177Z ^[[36;1mdocker exec cloud-mc mc mb myminio/my-cloud-storage | tee process_records_results/step07-create-bucket.txt^[[0m
+minio-fault-tolerance	Step 7 create bucket	2026-06-11T17:19:36.4161875Z ^[[36;1mdocker exec cloud-mc mc ls myminio | tee process_records_results/step07-list-buckets.txt^[[0m
+minio-fault-tolerance	Step 7 create bucket	2026-06-11T17:19:36.4195390Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 7 create bucket	2026-06-11T17:19:36.4195674Z ##[endgroup]
+minio-fault-tolerance	Step 7 create bucket	2026-06-11T17:19:36.4873060Z Bucket created successfully `myminio/my-cloud-storage`.
+minio-fault-tolerance	Step 7 create bucket	2026-06-11T17:19:36.5532221Z [2026-06-11 17:19:36 UTC]     0B my-cloud-storage/
+minio-fault-tolerance	Step 8 create and upload large test file	﻿2026-06-11T17:19:36.5600774Z ##[group]Run dd if=/dev/urandom of=bigfile.bin bs=1M count=20 status=progress 2>&1 | tee process_records_results/step08-dd-create-file.txt
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.5601697Z ^[[36;1mdd if=/dev/urandom of=bigfile.bin bs=1M count=20 status=progress 2>&1 | tee process_records_results/step08-dd-create-file.txt^[[0m
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.5602390Z ^[[36;1mls -lh bigfile.bin | tee process_records_results/step08-file-size.txt^[[0m
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.5602850Z ^[[36;1mdocker cp bigfile.bin cloud-mc:/bigfile.bin^[[0m
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.5603450Z ^[[36;1mdocker exec cloud-mc mc cp /bigfile.bin myminio/my-cloud-storage/ | tee process_records_results/step08-upload-file.txt^[[0m
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.5636756Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.5637036Z ##[endgroup]
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.6353226Z 20+0 records in
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.6353783Z 20+0 records out
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.6354289Z 20971520 bytes (21 MB, 20 MiB) copied, 0.0649245 s, 323 MB/s
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.6372816Z -rw-r--r-- 1 runner runner 20M Jun 11 17:19 bigfile.bin
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.7409011Z `/bigfile.bin` -> `myminio/my-cloud-storage/bigfile.bin`
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.8154499Z ┌───────────┬─────────────┬──────────┬──────────────┐
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.8155221Z │ Total     │ Transferred │ Duration │ Speed        │
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.8155846Z │ 20.00 MiB │ 20.00 MiB   │ 00m00s   │ 253.05 MiB/s │
+minio-fault-tolerance	Step 8 create and upload large test file	2026-06-11T17:19:36.8156448Z └───────────┴─────────────┴──────────┴──────────────┘
+minio-fault-tolerance	Step 9 verify object upload	﻿2026-06-11T17:19:36.8242960Z ##[group]Run docker exec cloud-mc mc ls myminio/my-cloud-storage/ | tee process_records_results/step09-list-objects.txt
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.8243832Z ^[[36;1mdocker exec cloud-mc mc ls myminio/my-cloud-storage/ | tee process_records_results/step09-list-objects.txt^[[0m
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.8244625Z ^[[36;1mdocker exec cloud-mc mc stat myminio/my-cloud-storage/bigfile.bin | tee process_records_results/step09-object-stat.txt^[[0m
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.8277773Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.8278262Z ##[endgroup]
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.8933677Z [2026-06-11 17:19:36 UTC]  20MiB STANDARD bigfile.bin
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9592796Z Name      : bigfile.bin
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9593276Z Date      : 2026-06-11 17:19:36 UTC 
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9593696Z Size      : 20 MiB 
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9594080Z ETag      : 7cf503c4a3b0cd5a1a6568afb5eeeedc-2 
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9594536Z Type      : file 
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9594850Z Metadata  :
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9595196Z   Content-Type: application/octet-stream 
+minio-fault-tolerance	Step 9 verify object upload	2026-06-11T17:19:36.9595632Z 
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	﻿2026-06-11T17:19:36.9658953Z ##[group]Run for d in data1 data2 data3 data4; do
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9659404Z ^[[36;1mfor d in data1 data2 data3 data4; do^[[0m
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9659853Z ^[[36;1m  echo "===== $d =====" | tee -a process_records_results/step10-backend-tree.txt^[[0m
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9660463Z ^[[36;1m  find "$d" -maxdepth 6 -type f | sort | tee -a process_records_results/step10-backend-tree.txt^[[0m
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9660953Z ^[[36;1mdone^[[0m
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9661499Z ^[[36;1mfind data1 data2 data3 data4 -name xl.meta -o -name part.1 -o -name part.2 | sort | tee process_records_results/step10-key-fragments.txt^[[0m
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9694491Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9694774Z ##[endgroup]
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9776758Z ===== data1 =====
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9797822Z data1/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9798934Z data1/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9799425Z data1/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9799749Z data1/.minio.sys/format.json
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9800072Z data1/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9800508Z data1/.minio.sys/tmp/.trash/.writable-check-e9411a21-d4cd-4042-b751-0c56b566550a.tmp
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9801021Z data1/.minio.sys/tmp/.trash/22b18a12-3f41-4a83-a784-a80a2d512558
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9801429Z data1/.minio.sys/tmp/.trash/ada5a18d-c839-4683-ae41-843afd71aa36
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9801870Z data1/.minio.sys/tmp/f0355d33-3ffd-420a-8d82-d098119106fa
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9802598Z data1/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9803432Z data1/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9804093Z data1/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9811967Z ===== data2 =====
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9832508Z data2/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9833395Z data2/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9837431Z data2/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9838359Z data2/.minio.sys/format.json
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9838721Z data2/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9839333Z data2/.minio.sys/tmp/.trash/.writable-check-452c8740-5776-4e60-a69e-8055a1599c84.tmp
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9840159Z data2/.minio.sys/tmp/.trash/4fd3aa83-a8ef-4dea-814e-e2081a91c5b8
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9840832Z data2/.minio.sys/tmp/.trash/fb154915-6cca-4909-bce0-51264c1204da
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9841741Z data2/.minio.sys/tmp/ae3bc82d-5525-44c9-9c87-a631b6a406be
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9842577Z data2/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9843408Z data2/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9844071Z data2/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9847719Z ===== data3 =====
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9867514Z data3/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9868551Z data3/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9869484Z data3/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9869866Z data3/.minio.sys/format.json
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9870161Z data3/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9870607Z data3/.minio.sys/tmp/.trash/.writable-check-da82cdf8-8586-479d-ae09-9e10d0c2369a.tmp
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9871125Z data3/.minio.sys/tmp/.trash/442c8ef1-c48d-41fe-9e25-c54ff110322e
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9871554Z data3/.minio.sys/tmp/.trash/dfc7a4ed-cbdc-4d49-aac1-d11fb5c6be5e
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9871970Z data3/.minio.sys/tmp/108f2516-84c3-4126-8035-d12e33dac471
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9872660Z data3/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9873487Z data3/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9874152Z data3/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9882326Z ===== data4 =====
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9902308Z data4/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9903241Z data4/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9903745Z data4/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9904220Z data4/.minio.sys/format.json
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9904617Z data4/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9905283Z data4/.minio.sys/tmp/.trash/.writable-check-eb20464d-198d-4372-b19b-60bae52db302.tmp
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9906097Z data4/.minio.sys/tmp/.trash/a4457107-e7b6-4167-9bdf-94decc764e20
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9906527Z data4/.minio.sys/tmp/.trash/da3d52c0-0c4f-45f9-ac66-46728f7db1a8
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9907192Z data4/.minio.sys/tmp/1beb5f0f-843a-4e93-8358-a455437a87e9
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9908572Z data4/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9909511Z data4/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9910191Z data4/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9932174Z data1/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9933022Z data1/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9933875Z data1/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9934424Z data1/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9935079Z data1/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9935970Z data1/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9936685Z data1/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9937258Z data2/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9937699Z data2/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9938237Z data2/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9938568Z data2/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9939175Z data2/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9939924Z data2/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9940348Z data2/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9940724Z data3/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9941099Z data3/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9941412Z data3/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9941727Z data3/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9942114Z data3/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9942849Z data3/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9943263Z data3/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9943615Z data4/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9943977Z data4/.minio.sys/config/config.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9944288Z data4/.minio.sys/config/iam/format.json/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9944597Z data4/.minio.sys/pool.bin/xl.meta
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9944960Z data4/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9945444Z data4/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+minio-fault-tolerance	Step 10 observe backend storage fragmentation	2026-06-11T17:19:36.9945838Z data4/my-cloud-storage/bigfile.bin/xl.meta
+minio-fault-tolerance	Step 11 simulate one disk failure	﻿2026-06-11T17:19:36.9972413Z ##[group]Run docker compose down | tee process_records_results/step11-compose-down.txt
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9973068Z ^[[36;1mdocker compose down | tee process_records_results/step11-compose-down.txt^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9973500Z ^[[36;1msudo rm -rf data3^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9973753Z ^[[36;1mmkdir data3^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9974245Z ^[[36;1mecho "data3 deleted and recreated to simulate disk failure" | tee process_records_results/step11-disk-failure.txt^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9974915Z ^[[36;1mls -la data3 | tee -a process_records_results/step11-disk-failure.txt^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9975307Z ^[[36;1mdocker compose up -d^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9975563Z ^[[36;1msleep 25^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9975929Z ^[[36;1mdocker ps | tee process_records_results/step11-docker-ps-after-restart.txt^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:36.9976560Z ^[[36;1mdocker logs cloud-minio --tail 120 | tee process_records_results/step11-minio-logs-after-restart.txt^[[0m
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:37.0009124Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:37.0009441Z ##[endgroup]
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:37.0900299Z  Container cloud-mc  Stopping
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.1880647Z  Container cloud-mc  Stopped
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.1881137Z  Container cloud-mc  Removing
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.1951119Z  Container cloud-mc  Removed
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.1951741Z  Container cloud-minio  Stopping
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.3180325Z  Container cloud-minio  Stopped
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.3181013Z  Container cloud-minio  Removing
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.3243535Z  Container cloud-minio  Removed
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.3252261Z  Network lab9-distributed-object-storage_default  Removing
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.4242316Z  Network lab9-distributed-object-storage_default  Removed
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.4393358Z data3 deleted and recreated to simulate disk failure
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.4408793Z total 8
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.4409465Z drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 .
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.4410010Z drwxr-xr-x 9 runner runner 4096 Jun 11 17:19 ..
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.5074894Z  Network lab9-distributed-object-storage_default  Creating
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.5433242Z  Network lab9-distributed-object-storage_default  Created
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.5436943Z  Container cloud-minio  Creating
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.5655902Z  Container cloud-minio  Created
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.5656450Z  Container cloud-mc  Creating
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.5751651Z  Container cloud-mc  Created
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.5762184Z  Container cloud-minio  Starting
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.7346104Z  Container cloud-minio  Started
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.7346537Z  Container cloud-mc  Starting
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:19:47.8550006Z  Container cloud-mc  Started
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8720023Z CONTAINER ID   IMAGE                 COMMAND                  CREATED          STATUS          PORTS                                                             NAMES
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8721959Z bf92f09e9be9   minio/mc              "/bin/sh -c 'tail -f…"   25 seconds ago   Up 25 seconds                                                                     cloud-mc
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8724030Z 3575d995c46b   quay.io/minio/minio   "/usr/bin/docker-ent…"   25 seconds ago   Up 25 seconds   0.0.0.0:9000-9001->9000-9001/tcp, [::]:9000-9001->9000-9001/tcp   cloud-minio
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8852329Z MinIO Object Storage Server
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8853249Z Copyright: 2015-2026 MinIO, Inc.
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8858964Z License: GNU AGPLv3 - https://www.gnu.org/licenses/agpl-3.0.html
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8859663Z Version: RELEASE.2025-09-07T16-13-09Z (go1.24.6 linux/amd64)
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8859925Z 
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8860082Z API: http://172.18.0.2:9000  http://127.0.0.1:9000 
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8860467Z WebUI: http://172.18.0.2:9001 http://127.0.0.1:9001  
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8860696Z 
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8860804Z Docs: https://docs.min.io
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8861250Z Healing drive '/data3' - 'mc admin heal alias/ --verbose' to check the current status.
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8861710Z Healing drive '/data3' - use 4 parallel workers.
+minio-fault-tolerance	Step 11 simulate one disk failure	2026-06-11T17:20:12.8862082Z Healing of drive '/data3' is finished (healed: 2, skipped: 0).
+minio-fault-tolerance	Step 12 verify fault tolerance	﻿2026-06-11T17:20:12.8897168Z ##[group]Run docker exec cloud-mc mc alias set myminio http://minio:9000 admin password123 | tee process_records_results/step12-mc-alias-after-restart.txt
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8898834Z ^[[36;1mdocker exec cloud-mc mc alias set myminio http://minio:9000 admin password123 | tee process_records_results/step12-mc-alias-after-restart.txt^[[0m
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8899757Z ^[[36;1mdocker exec cloud-mc mc ls myminio/my-cloud-storage/ | tee process_records_results/step12-list-after-failure.txt^[[0m
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8900476Z ^[[36;1mdocker exec cloud-mc mc cat myminio/my-cloud-storage/bigfile.bin > recovered-bigfile.bin^[[0m
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8901160Z ^[[36;1msha256sum bigfile.bin recovered-bigfile.bin | tee process_records_results/step12-sha256-compare.txt^[[0m
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8901689Z ^[[36;1mcmp bigfile.bin recovered-bigfile.bin^[[0m
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8902431Z ^[[36;1mecho "Fault tolerance verified: bigfile.bin remained readable after deleting one storage directory." | tee process_records_results/step12-fault-tolerance-result.txt^[[0m
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8935257Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.8935531Z ##[endgroup]
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:12.9594257Z Added `myminio` successfully.
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:13.0263988Z [2026-06-11 17:19:36 UTC]  20MiB STANDARD bigfile.bin
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:13.1561356Z fac141f56ffa18065dd737647253367f9aecb0018d8456128291a0256a6eda34  bigfile.bin
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:13.1734923Z fac141f56ffa18065dd737647253367f9aecb0018d8456128291a0256a6eda34  recovered-bigfile.bin
+minio-fault-tolerance	Step 12 verify fault tolerance	2026-06-11T17:20:13.1884165Z Fault tolerance verified: bigfile.bin remained readable after deleting one storage directory.
+minio-fault-tolerance	Step 13 cleanup	﻿2026-06-11T17:20:13.1915997Z ##[group]Run docker compose down 2>&1 | tee process_records_results/step13-cleanup.txt || true
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:13.1916646Z ^[[36;1mdocker compose down 2>&1 | tee process_records_results/step13-cleanup.txt || true^[[0m
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:13.1917211Z ^[[36;1mdocker ps | tee process_records_results/step13-docker-ps-after-cleanup.txt^[[0m
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:13.1950406Z shell: /usr/bin/bash -e {0}
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:13.1950692Z ##[endgroup]
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:13.2661686Z  Container cloud-mc  Stopping
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.3488630Z  Container cloud-mc  Stopped
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.3489293Z  Container cloud-mc  Removing
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.3537331Z  Container cloud-mc  Removed
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.3538138Z  Container cloud-minio  Stopping
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.4659890Z  Container cloud-minio  Stopped
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.4660785Z  Container cloud-minio  Removing
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.4714268Z  Container cloud-minio  Removed
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.4721517Z  Network lab9-distributed-object-storage_default  Removing
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.5592670Z  Network lab9-distributed-object-storage_default  Removed
+minio-fault-tolerance	Step 13 cleanup	2026-06-11T17:20:23.5739995Z CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+minio-fault-tolerance	Upload experiment records and results	﻿2026-06-11T17:20:23.5814348Z ##[group]Run actions/upload-artifact@v4
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5814670Z with:
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5814903Z   name: lab9-process-records-results
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5815195Z   path: process_records_results/
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5815509Z   if-no-files-found: warn
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5815759Z   compression-level: 6
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5816005Z   overwrite: false
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5816429Z   include-hidden-files: false
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.5816686Z ##[endgroup]
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.8001697Z With the provided path, there will be 25 files uploaded
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.8006501Z Artifact name is valid!
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:23.8007369Z Root directory input is valid!
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.0306933Z Beginning upload of artifact content to blob storage
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.1327017Z Uploaded bytes 6573
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.1504810Z Finished uploading artifact content to blob storage!
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.1507257Z SHA256 digest of uploaded artifact zip is b8a3d97a1fc579303366aa3d04ac03187f3af65351297da9daeb0eb77eefc94c
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.1509397Z Finalizing artifact upload
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.3149221Z Artifact lab9-process-records-results.zip successfully finalized. Artifact ID 7571728819
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.3150591Z Artifact lab9-process-records-results has been successfully uploaded! Final size is 6573 bytes. Artifact ID is 7571728819
+minio-fault-tolerance	Upload experiment records and results	2026-06-11T17:20:24.3152113Z Artifact download URL: https://github.com/whatokk/lab9-distributed-object-storage/actions/runs/27364710248/artifacts/7571728819
+minio-fault-tolerance	Post Checkout source code	﻿2026-06-11T17:20:24.3362188Z Post job cleanup.
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4325458Z [command]/usr/bin/git version
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4366174Z git version 2.54.0
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4410941Z Temporarily overriding HOME='/home/runner/work/_temp/205cb13a-dc72-4001-87ee-ba00277e3427' before making global git config changes
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4412237Z Adding repository directory to the temporary git global config as a safe directory
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4418874Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lab9-distributed-object-storage/lab9-distributed-object-storage
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4461728Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4498979Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4763785Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4792677Z http.https://github.com/.extraheader
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4808182Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.4844313Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.5097068Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+minio-fault-tolerance	Post Checkout source code	2026-06-11T17:20:24.5134012Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+minio-fault-tolerance	Complete job	﻿2026-06-11T17:20:24.5512288Z Cleaning up orphan processes
+minio-fault-tolerance	Complete job	2026-06-11T17:20:24.5856771Z ##[warning]Node.js 20 actions are deprecated. The following actions are running on Node.js 20 and may not work as expected: actions/checkout@v4, actions/upload-artifact@v4. Actions will be forced to run with Node.js 24 by default starting June 16th, 2026. Node.js 20 will be removed from the runner on September 16th, 2026. Please check if updated versions of these actions are available that support Node.js 24. To opt into Node.js 24 now, set the FORCE_JAVASCRIPT_ACTIONS_TO_NODE24=true environment variable on the runner or in your workflow file. Once Node.js 24 becomes the default, you can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

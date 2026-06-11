@@ -1,0 +1,4 @@
+data3 deleted and recreated to simulate disk failure
+total 8
+drwxr-xr-x 2 runner runner 4096 Jun 11 17:19 .
+drwxr-xr-x 9 runner runner 4096 Jun 11 17:19 ..

@@ -1,0 +1,52 @@
+===== data1 =====
+data1/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+data1/.minio.sys/config/config.json/xl.meta
+data1/.minio.sys/config/iam/format.json/xl.meta
+data1/.minio.sys/format.json
+data1/.minio.sys/pool.bin/xl.meta
+data1/.minio.sys/tmp/.trash/.writable-check-e9411a21-d4cd-4042-b751-0c56b566550a.tmp
+data1/.minio.sys/tmp/.trash/22b18a12-3f41-4a83-a784-a80a2d512558
+data1/.minio.sys/tmp/.trash/ada5a18d-c839-4683-ae41-843afd71aa36
+data1/.minio.sys/tmp/f0355d33-3ffd-420a-8d82-d098119106fa
+data1/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+data1/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+data1/my-cloud-storage/bigfile.bin/xl.meta
+===== data2 =====
+data2/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+data2/.minio.sys/config/config.json/xl.meta
+data2/.minio.sys/config/iam/format.json/xl.meta
+data2/.minio.sys/format.json
+data2/.minio.sys/pool.bin/xl.meta
+data2/.minio.sys/tmp/.trash/.writable-check-452c8740-5776-4e60-a69e-8055a1599c84.tmp
+data2/.minio.sys/tmp/.trash/4fd3aa83-a8ef-4dea-814e-e2081a91c5b8
+data2/.minio.sys/tmp/.trash/fb154915-6cca-4909-bce0-51264c1204da
+data2/.minio.sys/tmp/ae3bc82d-5525-44c9-9c87-a631b6a406be
+data2/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+data2/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+data2/my-cloud-storage/bigfile.bin/xl.meta
+===== data3 =====
+data3/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+data3/.minio.sys/config/config.json/xl.meta
+data3/.minio.sys/config/iam/format.json/xl.meta
+data3/.minio.sys/format.json
+data3/.minio.sys/pool.bin/xl.meta
+data3/.minio.sys/tmp/.trash/.writable-check-da82cdf8-8586-479d-ae09-9e10d0c2369a.tmp
+data3/.minio.sys/tmp/.trash/442c8ef1-c48d-41fe-9e25-c54ff110322e
+data3/.minio.sys/tmp/.trash/dfc7a4ed-cbdc-4d49-aac1-d11fb5c6be5e
+data3/.minio.sys/tmp/108f2516-84c3-4126-8035-d12e33dac471
+data3/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+data3/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+data3/my-cloud-storage/bigfile.bin/xl.meta
+===== data4 =====
+data4/.minio.sys/buckets/my-cloud-storage/.metadata.bin/xl.meta
+data4/.minio.sys/config/config.json/xl.meta
+data4/.minio.sys/config/iam/format.json/xl.meta
+data4/.minio.sys/format.json
+data4/.minio.sys/pool.bin/xl.meta
+data4/.minio.sys/tmp/.trash/.writable-check-eb20464d-198d-4372-b19b-60bae52db302.tmp
+data4/.minio.sys/tmp/.trash/a4457107-e7b6-4167-9bdf-94decc764e20
+data4/.minio.sys/tmp/.trash/da3d52c0-0c4f-45f9-ac66-46728f7db1a8
+data4/.minio.sys/tmp/1beb5f0f-843a-4e93-8358-a455437a87e9
+data4/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.1
+data4/my-cloud-storage/bigfile.bin/5df985c3-32f2-4544-a171-179952cd9f23/part.2
+data4/my-cloud-storage/bigfile.bin/xl.meta

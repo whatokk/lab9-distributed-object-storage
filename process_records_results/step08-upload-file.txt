@@ -1,0 +1,5 @@
+`/bigfile.bin` -> `myminio/my-cloud-storage/bigfile.bin`
+┌───────────┬─────────────┬──────────┬──────────────┐
+│ Total     │ Transferred │ Duration │ Speed        │
+│ 20.00 MiB │ 20.00 MiB   │ 00m00s   │ 253.05 MiB/s │
+└───────────┴─────────────┴──────────┴──────────────┘

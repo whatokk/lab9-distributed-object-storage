@@ -1,0 +1,8 @@
+Name      : bigfile.bin
+Date      : 2026-06-11 17:19:36 UTC 
+Size      : 20 MiB 
+ETag      : 7cf503c4a3b0cd5a1a6568afb5eeeedc-2 
+Type      : file 
+Metadata  :
+  Content-Type: application/octet-stream 
+

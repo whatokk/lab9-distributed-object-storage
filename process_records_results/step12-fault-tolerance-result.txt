@@ -1,0 +1,1 @@
+Fault tolerance verified: bigfile.bin remained readable after deleting one storage directory.
