@@ -1,0 +1,95 @@
+name: Lab9 Distributed Object Storage
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  minio-fault-tolerance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Step 1 and 2 create storage directories
+        run: |
+          mkdir -p process_records_results
+          mkdir -p data1 data2 data3 data4
+          ls -la | tee process_records_results/step02-storage-directories.txt
+
+      - name: Step 3 and 4 show docker compose file
+        run: |
+          cat docker-compose.yml | tee process_records_results/step03-docker-compose.yml
+          docker compose version | tee process_records_results/docker-compose-version.txt
+
+      - name: Step 5 launch distributed MinIO cluster
+        run: |
+          docker compose up -d
+          sleep 20
+          docker ps | tee process_records_results/step05-docker-ps.txt
+          docker logs cloud-minio --tail 80 | tee process_records_results/step05-minio-logs.txt
+
+      - name: Step 6 configure MinIO client alias
+        run: |
+          docker exec cloud-mc mc alias set myminio http://minio:9000 admin password123 | tee process_records_results/step06-mc-alias.txt
+
+      - name: Step 7 create bucket
+        run: |
+          docker exec cloud-mc mc mb myminio/my-cloud-storage | tee process_records_results/step07-create-bucket.txt
+          docker exec cloud-mc mc ls myminio | tee process_records_results/step07-list-buckets.txt
+
+      - name: Step 8 create and upload large test file
+        run: |
+          dd if=/dev/urandom of=bigfile.bin bs=1M count=20 status=progress 2>&1 | tee process_records_results/step08-dd-create-file.txt
+          ls -lh bigfile.bin | tee process_records_results/step08-file-size.txt
+          docker cp bigfile.bin cloud-mc:/bigfile.bin
+          docker exec cloud-mc mc cp /bigfile.bin myminio/my-cloud-storage/ | tee process_records_results/step08-upload-file.txt
+
+      - name: Step 9 verify object upload
+        run: |
+          docker exec cloud-mc mc ls myminio/my-cloud-storage/ | tee process_records_results/step09-list-objects.txt
+          docker exec cloud-mc mc stat myminio/my-cloud-storage/bigfile.bin | tee process_records_results/step09-object-stat.txt
+
+      - name: Step 10 observe backend storage fragmentation
+        run: |
+          for d in data1 data2 data3 data4; do
+            echo "===== $d =====" | tee -a process_records_results/step10-backend-tree.txt
+            find "$d" -maxdepth 6 -type f | sort | tee -a process_records_results/step10-backend-tree.txt
+          done
+          find data1 data2 data3 data4 -name xl.meta -o -name part.1 -o -name part.2 | sort | tee process_records_results/step10-key-fragments.txt
+
+      - name: Step 11 simulate one disk failure
+        run: |
+          docker compose down | tee process_records_results/step11-compose-down.txt
+          rm -rf data3
+          mkdir data3
+          echo "data3 deleted and recreated to simulate disk failure" | tee process_records_results/step11-disk-failure.txt
+          ls -la data3 | tee -a process_records_results/step11-disk-failure.txt
+          docker compose up -d
+          sleep 25
+          docker ps | tee process_records_results/step11-docker-ps-after-restart.txt
+          docker logs cloud-minio --tail 120 | tee process_records_results/step11-minio-logs-after-restart.txt
+
+      - name: Step 12 verify fault tolerance
+        run: |
+          docker exec cloud-mc mc alias set myminio http://minio:9000 admin password123 | tee process_records_results/step12-mc-alias-after-restart.txt
+          docker exec cloud-mc mc ls myminio/my-cloud-storage/ | tee process_records_results/step12-list-after-failure.txt
+          docker exec cloud-mc mc cat myminio/my-cloud-storage/bigfile.bin > recovered-bigfile.bin
+          sha256sum bigfile.bin recovered-bigfile.bin | tee process_records_results/step12-sha256-compare.txt
+          cmp bigfile.bin recovered-bigfile.bin
+          echo "Fault tolerance verified: bigfile.bin remained readable after deleting one storage directory." | tee process_records_results/step12-fault-tolerance-result.txt
+
+      - name: Step 13 cleanup
+        if: always()
+        run: |
+          docker compose down 2>&1 | tee process_records_results/step13-cleanup.txt || true
+          docker ps | tee process_records_results/step13-docker-ps-after-cleanup.txt
+
+      - name: Upload experiment records and results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab9-process-records-results
+          path: process_records_results/
